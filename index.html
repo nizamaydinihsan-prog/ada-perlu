@@ -1,1 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Website Pertamaku</title>
+<style>
+body {
+  background-color: black;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+  padding-top: 100px;
+}
+button {
+  background: blue;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+</style>
+</head>
+<body>
 
+<h1>Halo Dunia!</h1>
+<p>Ini website pertamaku.</p>
+
+<button onclick="ubahTulisan()">Klik Saya</button>
+
+<script>
+function ubahTulisan() {
+  document.querySelector("h1").innerText = "Selamat Datang!";
+}
+</script>
+
+</body>
+</html>
