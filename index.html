@@ -33,16 +33,25 @@ button:active {
 </head>
 <body>
 
-<h1>Halo Ges!</h1>
+<h1>Harap dibuka!</h1>
 <p>Apa apantat.</p>
 
 <button onclick="ubahTulisan()">Klik Saya</button>
 
 <script>
+
 function ubahTulisan() {
-  document.querySelector("h1").innerText = "Selamat Datang!..";
-  
+  const foto = document.createElement("img");
+
+  foto.src = "sddefault.jpg";
+  foto.style.width = "600px";
+  foto.style.maxWidth = "90%";
+  foto.style.display = "block";
+  foto.style.margin = "40px auto";
+
+  document.body.appendChild(foto);
 }
+
 </script>
 
 </body>
