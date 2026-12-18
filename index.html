@@ -36,11 +36,13 @@ button:active {
 <h1>Harap dibuka!</h1>
 <p>Apa apantat.</p>
 
-<button onclick="ubahTulisan()">Klik Saya</button>
-
+<button onclick="ubahTulisan()">Klik Saya</button >
+  <img id="foto" src="./sddefault.jpg"
 <script>
-
 function ubahTulisan() {
+    document.getElementById("foto").style.display = "block";
+}
+</script>
   const foto = document.createElement("img");
 
   foto.src = "./sddefault.jpg";
